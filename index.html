@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Site - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <nav>
+    <div class="nav-container">
+      <div class="logo">✨ ShopHub</div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="cart-icon">
+        🛒 Cart
+        <span class="cart-count">3</span>
+      </div>
+    </div>
+  </nav>
+  <header>
+    <h1>Welcome to Our Store! 🛍️</h1>
+    <p>Discover amazing products at unbeatable prices. Quality you can trust.</p>
+    <div class="header-badges">
+      <span class="badge">✓ Free Shipping</span>
+      <span class="badge">✓ 30-Day Returns</span>
+      <span class="badge">✓ Secure Checkout</span>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Featured Products</h2>
+      <p class="section-subtitle">Handpicked items just for you</p>
+      <div class="product-list">
+        <div class="product">
+          <div class="product-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop"
+              alt="Wireless Headphones" />
+            <span class="product-badge">HOT</span>
+            <div class="quick-view">👁️ Quick View</div>
+          </div>
+          <div class="product-content">
+            <div class="product-rating">⭐⭐⭐⭐⭐</div>
+            <h3>Wireless Headphones</h3>
+            <p class="product-description">Premium sound quality with noise cancellation</p>
+            <div class="product-price-wrapper">
+              <p>$19.99</p>
+              <span class="product-old-price">$39.99</span>
+            </div>
+            <button class="shop-btn">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product">
+          <div class="product-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop"
+              alt="Smart Watch" />
+            <span class="product-badge">NEW</span>
+            <div class="quick-view">👁️ Quick View</div>
+          </div>
+          <div class="product-content">
+            <div class="product-rating">⭐⭐⭐⭐⭐</div>
+            <h3>Smart Watch</h3>
+            <p class="product-description">Track your fitness and stay connected</p>
+            <div class="product-price-wrapper">
+              <p>$29.99</p>
+              <span class="product-old-price">$49.99</span>
+            </div>
+            <button class="shop-btn">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product">
+          <div class="product-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=400&fit=crop"
+              alt="Sunglasses" />
+            <span class="product-badge">SALE</span>
+            <div class="quick-view">👁️ Quick View</div>
+          </div>
+          <div class="product-content">
+            <div class="product-rating">⭐⭐⭐⭐⭐</div>
+            <h3>Sunglasses</h3>
+            <p class="product-description">UV protection with stylish design</p>
+            <div class="product-price-wrapper">
+              <p>$39.99</p>
+              <span class="product-old-price">$59.99</span>
+            </div>
+            <button class="shop-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-content">
+      <div class="footer-links">
+        <a href="#">About Us</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">FAQ</a>
+      </div>
+      <div class="social-links">
+        <div class="social-icon">📘</div>
+        <div class="social-icon">🐦</div>
+        <div class="social-icon">📷</div>
+        <div class="social-icon">💼</div>
+      </div>
+      <p>&copy; 2026 Shopping Site. All rights reserved. | Made with ❤️</p>
+    </div>
+  </footer>
+  <script>
+    // Scroll progress bar
+    window.addEventListener('scroll', () => {
+      const scrollProgress = document.getElementById('scrollProgress');
+      const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+      const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrollPercentage = (scrollTop / scrollHeight) * 100;
+      scrollProgress.style.width = scrollPercentage + '%';
+    });
+  </script>
+</body>
+
+</html>
